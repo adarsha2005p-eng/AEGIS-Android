@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Backgrounds & Surfaces: Deep Cyber Dark Navy -->
+    <color name="bg_dark_navy">#070A13</color>
+    <color name="bg_surface_navy">#0D1322</color>
+    <color name="bg_card_navy">#131B30</color>
+    <color name="bg_input_navy">#18233C</color>
+
+    <!-- Brand Accents: Futuristic Cyan & Cyber Violet -->
+    <color name="accent_cyan">#00F0FF</color>
+    <color name="accent_cyan_glow">#3300F0FF</color>
+    <color name="accent_violet">#8B5CF6</color>
+    <color name="accent_violet_glow">#338B5CF6</color>
+
+    <!-- Status & Alerts -->
+    <color name="status_offline_green">#10B981</color>
+    <color name="status_warning_amber">#F59E0B</color>
+    <color name="status_error_rose">#F43F5E</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_tertiary">#64748B</color>
+</resources>

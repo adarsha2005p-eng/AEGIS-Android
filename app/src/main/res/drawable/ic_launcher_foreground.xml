@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bold, symmetrical architectural geometric A centered inside 66dp safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,28 L58,28 L79,80 L69,80 L54,42 L39,80 L29,80 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43.5,60 L64.5,60 L67,67 L41,67 Z"/>
+</vector>

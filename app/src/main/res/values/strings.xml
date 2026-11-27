@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AEGIS</string>
+    <string name="offline_badge">OFFLINE • ON-DEVICE ONLY</string>
+    <string name="offline_status_desc">All AI processing executes locally with zero cloud connection.</string>
+</resources>

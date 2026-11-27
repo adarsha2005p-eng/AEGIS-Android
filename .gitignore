@@ -1,0 +1,41 @@
+# Gradle & Build Outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+app/.cxx/
+*.apk
+*.apks
+*.aab
+
+# IDE & Local Environment
+.idea/
+*.iml
+local.properties
+captures/
+
+# Signing & Secrets
+*.jks
+*.keystore
+*.p12
+*.pem
+gradle-app.setting
+
+# Local Model Binaries & User Data
+app/src/main/assets/models/*.gguf
+*.gguf
+!app/src/main/cpp/llama.cpp/models/*.gguf
+*.db
+*.db-shm
+*.db-wal
+
+# Temporary Device Captures & Logs
+live_log.txt
+*.log
+ui.xml
+ui2.xml
+screen.png
+screen2.png
+screen3.png
+screen_live.png
+deploy_to_device.ps1
